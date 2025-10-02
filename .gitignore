@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Envs
+venv/
+.venv/
+env/
+
+# Outputs
+downloads/
+downloads_*/
+manifests/
+*.part
+
+# Misc
+.pytest_cache/
+.coverage
