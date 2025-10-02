@@ -14,6 +14,8 @@ Quick Start
   - `python3 download_ppd_reports.py --states MA --limit-plans 1 --limit-years 1 --manifest manifests/sample.csv --output downloads_sample`
 - Full run (all states/plans/years):
   - `python3 download_ppd_reports.py --manifest manifests/all.csv --output downloads`
+  or
+  - `python3 download_ppd_reports.py`
 
 Output
 - Files saved as: `output/<STATE>/<PLAN_NAME>/<YEAR>/<TYPE>.pdf`
